@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Result</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Your Score:</h2>
+  <h1 id="score"></h1>
+
+  <button id="restart-btn">Restart Quiz</button>
+</div>
+
+<script>
+  // get score from localStorage
+  
+  let score = localStorage.getItem("score");
+  document.getElementById("score").innerText = score;
+
+  document.getElementById("restart-btn").onclick = function () {
+    localStorage.clear();
+    window.location.href = "index.html";
+  };
+</script>
+
+</body>
+</html>
